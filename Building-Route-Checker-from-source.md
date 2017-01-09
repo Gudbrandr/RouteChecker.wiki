@@ -5,6 +5,7 @@
 2. Download or clone Route Checker's source from [this site](https://github.com/Gudbrandr/RouteChecker).
 
 3. Extract OpenBVE's source to a directory if you didn't clone it. You should have the following directory structure:
+```
 .
 ├── assets
 │   ├── Compatibility
@@ -15,10 +16,6 @@
 │   ├── Languages
 │   ├── Menu
 │   └── RouteViewer
-├── bin_debug
-│   └── Data
-├── bin_release
-│   └── Data
 ├── dependencies
 ├── documentation
 │   ├── Examples
@@ -36,11 +33,11 @@
 │   ├── RouteViewer
 │   └── TrainEditor
 └── wininstaller
-
+```
 4. Extract Route Checker's source to a directory if you didn't clone it. 
 
-5. Copy Route Checker's source into the directory containing OpenBVE's source. The structures are eth same intentionally so that Route Checker's source will end up in the right places.
-
+5. Copy Route Checker's source into the directory containing OpenBVE's source. The structures are the same intentionally so that Route Checker's source will end up in the right places.
+```
 .
 ├── assets
 │   ├── Compatibility
@@ -50,12 +47,8 @@
 │   ├── In-game
 │   ├── Languages
 │   ├── Menu
-│   ├── <span style="color: green;">RouteChecker</span>
+│   ├── RouteChecker    <--
 │   └── RouteViewer
-├── bin_debug
-│   └── Data
-├── bin_release
-│   └── Data
 ├── dependencies
 ├── documentation
 │   ├── Examples
@@ -70,7 +63,12 @@
 │   ├── OpenBVE
 │   ├── OpenBveApi
 │   ├── Plugins
-│   ├── <span style="color: green;">RouteChecker</span>
+│   ├── RouteChecker    <--
 │   ├── RouteViewer
 │   └── TrainEditor
 └── wininstaller
+```
+
+6. Open `source/routechecker/RouteChecker.csproj` in your IDE and build the project.
+
+7. Optionally, and this is probably the better option, you can open OpenBVE's solution in your IDE, right click on the solution in the project list, select `Add->Existing Project...`, add Route Checker's project to the solution and build it from there. 
